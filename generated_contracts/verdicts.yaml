@@ -1,0 +1,46 @@
+kind: DataContract
+apiVersion: v3.0.0
+id: verdicts-auto-contract
+info:
+  title: Auto-Generated Contract for verdicts
+  version: 1.0.0
+servers:
+  local:
+    type: local
+    path: C:\Users\hp\Documents\Tenacious training\TRP-Tutorials\Contract inforcer\your-week7-repo\outputs\week2\verdicts.jsonl
+    format: jsonl
+schema:
+  verdict_id:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  target_ref:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  rubric_id:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  rubric_version:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  scores:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  overall_verdict:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  overall_score:
+    type: number
+    minimum: 3.4
+    maximum: 3.4
+    description: Auto-profiled (LLM mapping disabled)
+  confidence:
+    type: number
+    minimum: 0.91
+    maximum: 0.91
+    description: Auto-profiled (LLM mapping disabled)
+  evaluated_at:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+lineage:
+  upstream: []
+  downstream: []

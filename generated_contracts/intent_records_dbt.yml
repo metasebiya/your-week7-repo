@@ -1,0 +1,19 @@
+version: 2
+models:
+- name: intent_records
+  columns:
+  - name: intent_id
+    tests:
+    - not_null
+  - name: description
+    tests:
+    - not_null
+  - name: code_refs
+    tests:
+    - not_null
+  - name: governance_tags
+    tests:
+    - not_null
+  - name: created_at
+    tests:
+    - not_null

@@ -1,0 +1,41 @@
+kind: DataContract
+apiVersion: v3.0.0
+id: runs-auto-contract
+info:
+  title: Auto-Generated Contract for runs
+  version: 1.0.0
+servers:
+  local:
+    type: local
+    path: C:\Users\hp\Documents\Tenacious training\TRP-Tutorials\Contract inforcer\your-week7-repo\outputs\traces\runs.jsonl
+    format: jsonl
+schema:
+  id:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  name:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  run_type:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  inputs:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  outputs:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  start_time:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  end_time:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  total_tokens:
+    type: number
+    minimum: 5090.0
+    maximum: 5090.0
+    description: Auto-profiled (LLM mapping disabled)
+lineage:
+  upstream: []
+  downstream: []

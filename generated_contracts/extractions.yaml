@@ -1,0 +1,44 @@
+kind: DataContract
+apiVersion: v3.0.0
+id: extractions-auto-contract
+info:
+  title: Auto-Generated Contract for extractions
+  version: 1.0.0
+servers:
+  local:
+    type: local
+    path: C:\Users\hp\Documents\Tenacious training\TRP-Tutorials\Contract inforcer\your-week7-repo\outputs\week3\extractions.jsonl
+    format: jsonl
+schema:
+  doc_id:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  source_path:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  source_hash:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  extracted_facts:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  entities:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  extraction_model:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  processing_time_ms:
+    type: number
+    minimum: 1240.0
+    maximum: 1240.0
+    description: Auto-profiled (LLM mapping disabled)
+  token_count:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  extracted_at:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+lineage:
+  upstream: []
+  downstream: []

@@ -1,0 +1,16 @@
+version: 2
+models:
+- name: extracted
+  columns:
+  - name: id
+    tests:
+    - not_null
+  - name: content_hash
+    tests:
+    - not_null
+  - name: extracted_text
+    tests:
+    - not_null
+  - name: timestamp
+    tests:
+    - not_null

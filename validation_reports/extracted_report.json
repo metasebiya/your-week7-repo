@@ -1,0 +1,61 @@
+{
+  "report_id": "aa6bb7eb-d038-4720-85a3-b558941f8ac5",
+  "contract_id": "extracted-auto-contract",
+  "snapshot_id": "eb8c7187352bebf9aece008182eec51357d1e3c59a9b5dfa5178b459599e8085",
+  "run_timestamp": "2026-04-01T13:34:35.950825+00:00",
+  "total_checks": 4,
+  "passed": 4,
+  "failed": 0,
+  "warned": 0,
+  "errored": 0,
+  "results": [
+    {
+      "check_id": "extracted-auto-contract.id.type",
+      "column_name": "id",
+      "check_type": "type_check",
+      "status": "PASS",
+      "actual_value": "0 deviations",
+      "expected": "type=string",
+      "severity": "CRITICAL",
+      "records_failing": 0,
+      "sample_failing": [],
+      "message": "Type validation for id."
+    },
+    {
+      "check_id": "extracted-auto-contract.content_hash.type",
+      "column_name": "content_hash",
+      "check_type": "type_check",
+      "status": "PASS",
+      "actual_value": "0 deviations",
+      "expected": "type=string",
+      "severity": "CRITICAL",
+      "records_failing": 0,
+      "sample_failing": [],
+      "message": "Type validation for content_hash."
+    },
+    {
+      "check_id": "extracted-auto-contract.extracted_text.type",
+      "column_name": "extracted_text",
+      "check_type": "type_check",
+      "status": "PASS",
+      "actual_value": "0 deviations",
+      "expected": "type=string",
+      "severity": "CRITICAL",
+      "records_failing": 0,
+      "sample_failing": [],
+      "message": "Type validation for extracted_text."
+    },
+    {
+      "check_id": "extracted-auto-contract.timestamp.type",
+      "column_name": "timestamp",
+      "check_type": "type_check",
+      "status": "PASS",
+      "actual_value": "0 deviations",
+      "expected": "type=string",
+      "severity": "CRITICAL",
+      "records_failing": 0,
+      "sample_failing": [],
+      "message": "Type validation for timestamp."
+    }
+  ]
+}

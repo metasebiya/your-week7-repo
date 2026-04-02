@@ -1,0 +1,22 @@
+version: 2
+models:
+- name: lineage_snapshots
+  columns:
+  - name: snapshot_id
+    tests:
+    - not_null
+  - name: codebase_root
+    tests:
+    - not_null
+  - name: git_commit
+    tests:
+    - not_null
+  - name: nodes
+    tests:
+    - not_null
+  - name: edges
+    tests:
+    - not_null
+  - name: captured_at
+    tests:
+    - not_null

@@ -1,0 +1,30 @@
+kind: DataContract
+apiVersion: v3.0.0
+id: intent_records-auto-contract
+info:
+  title: Auto-Generated Contract for intent_records
+  version: 1.0.0
+servers:
+  local:
+    type: local
+    path: C:\Users\hp\Documents\Tenacious training\TRP-Tutorials\Contract inforcer\your-week7-repo\outputs\week1\intent_records.jsonl
+    format: jsonl
+schema:
+  intent_id:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  description:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  code_refs:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  governance_tags:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  created_at:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+lineage:
+  upstream: []
+  downstream: []

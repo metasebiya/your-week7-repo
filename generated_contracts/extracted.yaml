@@ -1,0 +1,27 @@
+kind: DataContract
+apiVersion: v3.0.0
+id: extracted-auto-contract
+info:
+  title: Auto-Generated Contract for extracted
+  version: 1.0.0
+servers:
+  local:
+    type: local
+    path: C:\Users\hp\Documents\Tenacious training\TRP-Tutorials\Contract inforcer\outputs\week3\extracted.jsonl
+    format: jsonl
+schema:
+  id:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  content_hash:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  extracted_text:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  timestamp:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+lineage:
+  upstream: []
+  downstream: []

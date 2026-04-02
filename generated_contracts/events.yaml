@@ -1,0 +1,49 @@
+kind: DataContract
+apiVersion: v3.0.0
+id: events-auto-contract
+info:
+  title: Auto-Generated Contract for events
+  version: 1.0.0
+servers:
+  local:
+    type: local
+    path: C:\Users\hp\Documents\Tenacious training\TRP-Tutorials\Contract inforcer\your-week7-repo\outputs\week5\events.jsonl
+    format: jsonl
+schema:
+  event_id:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  event_type:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  aggregate_id:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  aggregate_type:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  sequence_number:
+    type: number
+    minimum: 42.0
+    maximum: 42.0
+    description: Auto-profiled (LLM mapping disabled)
+  payload:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  metadata:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  schema_version:
+    type: number
+    minimum: 1.0
+    maximum: 1.0
+    description: Auto-profiled (LLM mapping disabled)
+  occurred_at:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  recorded_at:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+lineage:
+  upstream: []
+  downstream: []

@@ -1,0 +1,28 @@
+version: 2
+models:
+- name: runs
+  columns:
+  - name: id
+    tests:
+    - not_null
+  - name: name
+    tests:
+    - not_null
+  - name: run_type
+    tests:
+    - not_null
+  - name: inputs
+    tests:
+    - not_null
+  - name: outputs
+    tests:
+    - not_null
+  - name: start_time
+    tests:
+    - not_null
+  - name: end_time
+    tests:
+    - not_null
+  - name: total_tokens
+    tests:
+    - not_null

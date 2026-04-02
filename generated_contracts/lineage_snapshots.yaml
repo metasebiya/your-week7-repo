@@ -1,0 +1,33 @@
+kind: DataContract
+apiVersion: v3.0.0
+id: lineage_snapshots-auto-contract
+info:
+  title: Auto-Generated Contract for lineage_snapshots
+  version: 1.0.0
+servers:
+  local:
+    type: local
+    path: C:\Users\hp\Documents\Tenacious training\TRP-Tutorials\Contract inforcer\your-week7-repo\outputs\week4\lineage_snapshots.jsonl
+    format: jsonl
+schema:
+  snapshot_id:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  codebase_root:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  git_commit:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  nodes:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  edges:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+  captured_at:
+    type: string
+    description: Auto-profiled (LLM mapping disabled)
+lineage:
+  upstream: []
+  downstream: []
